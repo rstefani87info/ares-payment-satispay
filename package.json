@@ -1,0 +1,14 @@
+{
+  "name": "@ares/payment-satispay",
+  "version": "1.0.0",
+  "description": "ARES Satispay Datasource",
+  "main": "src/index.js",
+  "type": "module",
+  "dependencies": {
+    "@ares/payment-datasource": "workspace:*"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}

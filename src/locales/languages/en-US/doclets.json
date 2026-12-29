@@ -1,0 +1,5 @@
+{
+  "index": {
+    "satispayDatasourceConstructor": "Creates a new Satispay Datasource instance."
+  }
+}
